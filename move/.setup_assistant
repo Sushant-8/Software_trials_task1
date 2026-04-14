@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: my_bot
+    relative_path: src/mybot.urdf
+  srdf:
+    relative_path: config/arm.srdf
+  package_settings:
+    author_name: deepak
+    author_email: deepak@gmail.com
+    generated_timestamp: 1776188720
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity

@@ -1,0 +1,9 @@
+# Default initial positions for arm's ros2_control fake system
+
+initial_positions:
+  elbow: 0
+  hip: 0
+  l_g_base: 0
+  r_g_base: 0
+  shoulder: 0
+  wrist: 0
